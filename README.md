@@ -31,7 +31,9 @@ https://lagunava.github.io/anjalicare/
 - The App Store button currently reads "Coming soon to the App Store" and is
   not linked — swap it for a real App Store badge link in `index.html`
   (the `store-pill` spans) once the app is live.
-- The phone in the hero is a pure CSS illustration, not a screenshot.
-  Drop real screenshots into an `assets/` folder and swap the `.phone` block
-  for `<img>` tags when you have them.
+- The phones (hero + Screens section) are pure CSS illustrations, not
+  screenshots. When you have real ones, drop them into
+  `assets/screenshots/` and swap each `.phone` block for an `<img>` tag.
+- Content refreshed 2026-11-28 to match the app (Procedure Cards,
+  vaccinations, dose check-off, voice Assistant).
 - `.nojekyll` tells Pages to serve the files as-is instead of running Jekyll.
