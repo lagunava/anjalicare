@@ -394,3 +394,12 @@ footer {
 @media (max-width: 800px) {
   .shots { grid-template-columns: 1fr; }
 }
+
+/* Real screenshot in the phone frame + brand icon */
+.phone.shot-frame { padding: 10px; }
+.phone.shot-frame img {
+  display: block;
+  width: 100%;
+  border-radius: 36px;
+}
+.brand-mark img { border-radius: 9px; display: block; }

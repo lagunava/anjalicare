@@ -7,7 +7,6 @@ Deploys automatically to GitHub Pages on every push to `main`.
 
 https://lagunava.github.io/anjalicare/
 
-
 ## One-time setup
 
 1. Create a **public** repository named `anjalicare` on GitHub.
@@ -32,9 +31,11 @@ https://lagunava.github.io/anjalicare/
 - The App Store button currently reads "Coming soon to the App Store" and is
   not linked — swap it for a real App Store badge link in `index.html`
   (the `store-pill` spans) once the app is live.
-- The phones (hero + Screens section) are pure CSS illustrations, not
-  screenshots. When you have real ones, drop them into
-  `assets/screenshots/` and swap each `.phone` block for an `<img>` tag.
+- The hero shows a real Care Card screenshot (`assets/care-card.png`) and
+  the brand mark/favicon use the app icon (`assets/icon.png`). The three
+  phones in the Screens section are still CSS illustrations — swap each
+  `.phone` block for an `<img>` when you have real screenshots of those
+  screens.
 - Content refreshed 2026-11-28 to match the app (Procedure Cards,
   vaccinations, dose check-off, voice Assistant).
 - `.nojekyll` tells Pages to serve the files as-is instead of running Jekyll.
