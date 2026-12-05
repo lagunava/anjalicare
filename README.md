@@ -40,5 +40,8 @@ https://lagunava.github.io/anjalicare/
   `src`s then. The old raw hero `assets/care-card.png` is unused and can
   be deleted.
 - Content refreshed 2026-11-28 to match the app (Procedure Cards,
-  vaccinations, dose check-off, voice Assistant).
+  vaccinations, dose check-off, voice Assistant), and again 2026-12-05
+  (Eye Prescription card, taken/skipped/missed doses, clinic doses
+  sharing one visit, Care Card contents; pricing split into Free /
+  Pro monthly-yearly / Pro Lifetime boxes — prices unchanged).
 - `.nojekyll` tells Pages to serve the files as-is instead of running Jekyll.
