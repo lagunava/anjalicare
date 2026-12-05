@@ -31,11 +31,14 @@ https://lagunava.github.io/anjalicare/
 - The App Store button currently reads "Coming soon to the App Store" and is
   not linked — swap it for a real App Store badge link in `index.html`
   (the `store-pill` spans) once the app is live.
-- The hero shows a real Care Card screenshot (`assets/care-card.png`) and
-  the brand mark/favicon use the app icon (`assets/icon.png`). The three
-  phones in the Screens section are still CSS illustrations — swap each
-  `.phone` block for an `<img>` when you have real screenshots of those
-  screens.
+- The hero shows the closed-Duo Care Recipients screenshot
+  (`assets/hero-closed-duo.png`, pre-framed — no CSS border) and the brand
+  mark/favicon use the app icon (`assets/icon.png`). The Screens section
+  reuses the two pre-framed Duo images (`assets/open-duo.png`,
+  `assets/hero-closed-duo.png`) as placeholders under the Timeline /
+  Medications / Assistant captions until the real pages arrive — swap the
+  `src`s then. The old raw hero `assets/care-card.png` is unused and can
+  be deleted.
 - Content refreshed 2026-11-28 to match the app (Procedure Cards,
   vaccinations, dose check-off, voice Assistant).
 - `.nojekyll` tells Pages to serve the files as-is instead of running Jekyll.
