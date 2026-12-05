@@ -28,6 +28,18 @@ https://lagunava.github.io/anjalicare/
 
 - All links in the page are relative, so the site works under the
   `/anjalicare/` subpath. If the repo is renamed, only the URL above changes.
+
+- **WebGL Duo section (2026-12-05):** the “See it open” section is a live 3D iPhone Duo that opens
+  from the Care Recipients list to the Care Card spread, autoplaying in a
+  loop (drag to rotate; any interaction stops the loop). It lives in
+  `duo/` as prebuilt output adapted from
+  [akashtdev/iphone-duo-animation](https://github.com/akashtdev/iphone-duo-animation)
+  (MIT, three.js) — no build step needed to deploy. The static open-Duo
+  image behind it is the poster/fallback while the 3.5 MB model loads (lazy-loaded below the fold). The hero itself stays a static picture.
+  To update the screens later, replace `duo/assets/anjalicare/inner.jpg`
+  (open spread, ~1600×1125) and `duo/assets/anjalicare/outer.jpg`
+  (closed outer display, ~774×1125) — no rebuild required.
+
 - The App Store button currently reads "Coming soon to the App Store" and is
   not linked — swap it for a real App Store badge link in `index.html`
   (the `store-pill` spans) once the app is live.
