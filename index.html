@@ -113,8 +113,13 @@
           <p class="caption">Timeline</p>
         </div>
         <div class="shot">
-          <img class="shot-img" src="assets/hero-closed-duo.webp" alt="AnjaliCare Care Recipients list on iPhone Duo: today's doses, next appointment and readiness at a glance">
-          <p class="caption">Medications</p>
+          <div class="duo-video closed">
+            <video autoplay muted loop playsinline preload="metadata" poster="assets/video-care-recipients-poster.webp" aria-label="Screen recording of the AnjaliCare Care Recipients list on iPhone Duo">
+              <source src="assets/video-care-recipients.mp4" type="video/mp4">
+            </video>
+            <img class="frame" src="assets/frame-closed.webp" alt="">
+          </div>
+          <p class="caption">Care Recipients</p>
         </div>
         <div class="shot">
           <img class="shot-img" src="assets/open-duo.webp" alt="AnjaliCare on iPhone Duo, open: Care Card beside the Care Recipients list">
@@ -193,5 +198,25 @@
   <footer>
     <p>&copy; 2026 AnjaliCare. Made for families caring together.</p>
   </footer>
+  <script>
+    // Framed screen recordings: pause off-screen; show the poster instead when reduced motion is preferred.
+    (function () {
+      var videos = document.querySelectorAll('.duo-video video');
+      if (!videos.length) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        videos.forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); });
+        return;
+      }
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.play().catch(function () {}); }
+            else { e.target.pause(); }
+          });
+        }, { threshold: 0.2 });
+        videos.forEach(function (v) { io.observe(v); });
+      }
+    })();
+  </script>
 </body>
 </html>
