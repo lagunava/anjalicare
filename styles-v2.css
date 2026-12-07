@@ -443,7 +443,7 @@ footer {
   max-width: 280px;
   aspect-ratio: 1515 / 2048;
 }
-.duo-video.closed video { left: 6.1%; top: 5.1%; width: 73.5%; height: 89.9%; }
+.duo-video.closed video { left: 9.4%; top: 3.7%; width: 83.0%; height: 90.6%; }
 
 /* WebGL Duo section: 3D iframe over the static poster (poster shows while the model loads) */
 .duo-stage {
