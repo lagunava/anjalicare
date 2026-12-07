@@ -431,7 +431,7 @@ footer {
   object-fit: cover;
   background: #101418;
   z-index: 2;
-  border-radius: 7.2% / 4.9%;
+  border-radius: 0 7.2% 7.2% 0 / 0 4.9% 4.9% 0;
 }
 .duo-video .frame {
   position: absolute;
