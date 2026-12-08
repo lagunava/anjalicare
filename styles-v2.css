@@ -480,3 +480,20 @@ footer {
 @media (max-width: 640px) {
   .duo-stage { height: 460px; }
 }
+
+/* Scroll reveal (housebook-style): fade only, once, as elements enter view. */
+.js .reveal { opacity: 0; transition: opacity .6s ease; }
+.js .reveal.visible { opacity: 1; }
+.js .section-lede.reveal { transition-delay: .08s; }
+.js .reveal-group > .reveal:nth-child(2) { transition-delay: .07s; }
+.js .reveal-group > .reveal:nth-child(3) { transition-delay: .14s; }
+.js .reveal-group > .reveal:nth-child(4) { transition-delay: .21s; }
+.js .reveal-group > .reveal:nth-child(5) { transition-delay: .28s; }
+.js .reveal-group > .reveal:nth-child(6) { transition-delay: .35s; }
+.js .reveal-group > .reveal:nth-child(7) { transition-delay: .42s; }
+.js .reveal-group > .reveal:nth-child(8) { transition-delay: .49s; }
+.js .reveal-group > .reveal:nth-child(9) { transition-delay: .56s; }
+.js .reveal-group > .reveal:nth-child(10) { transition-delay: .63s; }
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal { opacity: 1; transition: none; }
+}
