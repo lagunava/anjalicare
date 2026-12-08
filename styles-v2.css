@@ -503,3 +503,11 @@ html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Care Card wide card with rotating accent-colour GIF (trial). */
+.card-wide { grid-column: span 2; display: flex; align-items: center; gap: 1.5rem; }
+.card-wide .card-copy { flex: 1; }
+.care-card-gif { height: 320px; width: auto; border-radius: 14px; }
+@media (max-width: 800px) {
+  .card-wide { grid-column: auto; flex-direction: column; }
+}
