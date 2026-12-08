@@ -481,9 +481,9 @@ footer {
   .duo-stage { height: 460px; }
 }
 
-/* Scroll reveal (housebook-style): fade only, once, as elements enter view. */
-.js .reveal { opacity: 0; transition: opacity .6s ease; }
-.js .reveal.visible { opacity: 1; }
+/* Scroll reveal (housebook-style): fade + slight rise, once, as elements enter view. */
+.js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+.js .reveal.visible { opacity: 1; transform: translateY(0); }
 .js .section-lede.reveal { transition-delay: .08s; }
 .js .reveal-group > .reveal:nth-child(2) { transition-delay: .07s; }
 .js .reveal-group > .reveal:nth-child(3) { transition-delay: .14s; }
@@ -495,5 +495,5 @@ footer {
 .js .reveal-group > .reveal:nth-child(9) { transition-delay: .56s; }
 .js .reveal-group > .reveal:nth-child(10) { transition-delay: .63s; }
 @media (prefers-reduced-motion: reduce) {
-  .js .reveal { opacity: 1; transition: none; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
 }
