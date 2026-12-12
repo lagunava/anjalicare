@@ -521,3 +521,7 @@ html { scroll-behavior: smooth; }
 .page .updated { color: var(--muted); margin-bottom: 1.5rem; }
 .page hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
 footer a { color: inherit; }
+
+/* Footer social icon */
+footer .social { margin: 0 0 0.75rem; }
+.social-link { display: inline-block; line-height: 0; }
