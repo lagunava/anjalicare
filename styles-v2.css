@@ -280,6 +280,8 @@ a { color: var(--green); }
   border: 1px solid var(--line);
   border-radius: 20px;
   padding: 1.6rem;
+  display: flex;
+  flex-direction: column;
 }
 
 .card h3 { font-size: 1.35rem; margin-bottom: 0.5rem; }
@@ -505,11 +507,12 @@ html { scroll-behavior: smooth; }
 }
 
 /* Care Card wide card with rotating accent-colour GIF (trial). */
-.card-wide { grid-column: span 2; display: flex; align-items: center; gap: 1.5rem; }
+.card-wide { grid-column: span 2; display: flex; flex-direction: row; align-items: center; gap: 1.5rem; }
 .card-wide .card-copy { flex: 1; }
-.care-card-gif { height: 320px; width: auto; border-radius: 14px; }
+.care-card-gif { height: 320px; width: auto; border-radius: 14px; align-self: flex-end; }
 @media (max-width: 800px) {
   .card-wide { grid-column: auto; flex-direction: column; }
+  .care-card-gif { align-self: center; margin-top: auto; padding-top: 1rem; height: calc(320px + 1rem); }
 }
 
 /* Sub-pages (Privacy Policy, What's New) */
@@ -530,4 +533,4 @@ footer .social { margin: 0 0 0.75rem; }
 .readiness-shot { display: block; margin: 2.5rem auto 0; max-width: 360px; width: 100%; height: auto; }
 
 /* Feature-card screenshot (under the copy, centered) */
-.card-shot { display: block; margin: 1rem auto 0; height: 320px; width: auto; }
+.card-shot { display: block; margin: auto auto 0; padding-top: 1rem; height: calc(320px + 1rem); width: auto; }
