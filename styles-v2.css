@@ -525,3 +525,9 @@ footer a { color: inherit; }
 /* Footer social icon */
 footer .social { margin: 0 0 0.75rem; }
 .social-link { display: inline-block; line-height: 0; }
+
+/* Readiness section screenshot */
+.readiness-shot { display: block; margin: 2.5rem auto 0; max-width: 360px; width: 100%; height: auto; }
+
+/* Feature-card screenshot (under the copy, centered) */
+.card-shot { display: block; margin: 1rem auto 0; height: 320px; width: auto; }
