@@ -275,6 +275,12 @@ a { color: var(--green); }
   gap: 1.25rem;
 }
 
+/* Lone card in its own section sits in the middle column */
+.card-solo { grid-column: 2; }
+@media (max-width: 800px) {
+  .card-solo { grid-column: auto; }
+}
+
 .card {
   background: var(--white);
   border: 1px solid var(--line);
